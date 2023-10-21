@@ -85,7 +85,7 @@ Bu sekme yine size kalmış. Hangi ayarı hangi tuşa atamak isterseniz. Hangi s
 
 ## EK AYAR
 
-Burası benim gibi 1080p monitöre sahip olan ancak oyunu 2K veya 4K oynamak isteyenler için. (Her oyun için geçerlidir bu aaada ancak sadece DSR'e kadar olan yeri uygulasanız yeterli olacaktır diye düşünüyorum. Skyrim biraz daha ayar istiyor)
+Burası benim gibi 1080p monitöre sahip olan ancak oyunu 2K veya 4K oynamak isteyenler için. (Her oyun için geçerlidir bu arada ancak sadece DSR'e kadar olan yeri uygulasanız yeterli olacaktır diye düşünüyorum. Skyrim biraz daha ayar istiyor)
 
 Öncelikle oyun çözünürlüğümüzü 2K veya 4K için ayarlıyoruz. **2K için 2560x1440, 4K için 3840x2160**. Bunu SkyrimPrefs.ini'den ayarlayabilirsiniz. SSE Display Tweaks kullanıyorsanız onun üzerinden ayarlamanız lazım. Eğer SSE Display Tweaks üzerinden ayarlayacaksanız ayarın yanında ''#'' bu işaret varsa kaldırmayı unutmayın!
 
