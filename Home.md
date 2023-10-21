@@ -6,7 +6,7 @@ Bu rehber upscaler modunun patreon versiyonu üzerine yazılmıştır. Nexus sü
 2. Oyunu tam ekran değil de penceresiz tam ekran modun da çalıştırın. (Nasıl yapıldığını az sonra göstereceğim.)
 3. Oyunun ve ENB'nin **DOF (Depth of Field)'unu** kapatın.
 4. Yine oyunun ve ENB'nin **TAA** seçeneğininin tikini kaldırın yani kapatın.
-4.1. Oyun ekranında bulanıklığa sebep olabileceğini düşündüğünüz ayar veya mod var ise onları kapatmanızda fayda var.
+4.1. Oyun ekranında bulanıklığa sebep olabileceğini düşündüğünüz ayar veya mod var ise onları da kapatmanızda fayda var.
 5. Oyuna giriş yaptığınızda **END** tuşu ile upscaler'ın menüsünü açabilirsiniz. İsterseniz tuşu değiştirebilirisiniz onu da iler de anlatıcam.
 
 Ek olarak: Reshade kullanıyorsanız en az **5.6.0** sürümünü kullandığınıza dikkat edin. Detection Meter kullanıyorsanız da sürümünün en az **v0.17** olmasına dikkat edin.
