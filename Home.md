@@ -9,7 +9,7 @@ Bu rehber upscaler modunun patreon versiyonu üzerine yazılmıştır. Nexus sü
 4.1. Oyun ekranında bulanıklığa sebep olabileceğini düşündüğünüz ayar veya mod var ise onları da kapatmanızda fayda var.
 5. Oyuna giriş yaptığınızda **END** tuşu ile upscaler'ın menüsünü açabilirsiniz. İsterseniz tuşu değiştirebilirisiniz onu da ileri de anlatacağım.
 
-Ek olarak: Reshade kullanıyorsanız en az **5.6.0** sürümünü kullandığınıza dikkat edin. Detection Meter kullanıyorsanız da sürümünün en az **v0.17** olmasına dikkat edin.
+**Ek olarak:** Reshade kullanıyorsanız en az **5.6.0** sürümünü kullandığınıza dikkat edin. Detection Meter kullanıyorsanız da sürümünün en az **v0.17** olmasına dikkat edin.
 
 Oyunu tam ekran değil de penceresiz tam ekran da çalıştırmak için:
 
@@ -28,7 +28,7 @@ Bu kısımda eğer ekran kartınız **Nvidia ise 0 yani DLSS, AMD ise 1 yani FSR
 
 ![image](https://github.com/AxielT/Upsclaler-Guide/assets/125114641/a17afc40-a522-481c-8d53-4c0dce1b09f8)
 
-Gelelim kalite derecemize. Burada en iyi seçeneği seçmek size düşüyor. Tek tek denemeli ve size göre en iyisi hangisiyse onu seçmelisiniz. Zaten bir kere seçtikten sonra bir daha değişmeye gerek duyacağınızı düşünümüyorum. Ancak DLAA kullanacak olanlar kesin olarak 5'i seçmeli eğer seçmezlerse DLAA devre dışı kalacaktır haberiniz olsun. 
+Gelelim kalite derecemize. Burada en iyi seçeneği seçmek size düşüyor. Tek tek denemeli ve size göre en iyisi hangisiyse onu seçmelisiniz. Zaten bir kere seçtikten sonra bir daha değişmeye gerek duyacağınızı düşünmüyorum. Ancak DLAA kullanacak olanlar kesin olarak 5'i seçmeli eğer seçmezlerse DLAA devre dışı kalacaktır haberiniz olsun. 
 
 ![image](https://github.com/AxielT/Upsclaler-Guide/assets/125114641/015f35f6-e637-4af0-a239-52cd82a82f0a)
 
