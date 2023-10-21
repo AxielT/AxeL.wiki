@@ -83,7 +83,7 @@ Bu sekme yine size kalmış. Hangi ayarı hangi tuşa atamak isterseniz. Hangi s
 
 ## EK AYAR
 
-Burası benim gibi 1080p monitöre sahip olan ancak oyunu 2K veya 4K oynamak isteyenler için. (Her oyun için geçerlidir bu arada)
+Burası benim gibi 1080p monitöre sahip olan ancak oyunu 2K veya 4K oynamak isteyenler için. (Her oyun için geçerlidir bu aaada ancak sadece DSR'e kadar olan yeri uygulasanız yeterli olacaktır diye düşünüyorum. Skyrim biraz daha ayar istiyor)
 
 Öncelikle oyun çözünürlüğümüzü 2K veya 4K için ayarlıyoruz. **2K için 2560x1440, 4K için 3840x2160**. Bunu SkyrimPrefs.ini'den ayarlayabilirsiniz. SSE Display Tweaks kullanıyorsanız onun üzerinden ayarlamanız lazım. Eğer SSE Display Tweaks üzerinden ayarlayacaksanız ayarın yanında ''#'' bu işaret varsa kaldırmayı unutmayın!
 
@@ -93,11 +93,11 @@ Nvidia Control Panel üzerinden anlatıcam ancak Raden Software ile de benzerdir
 
 ![image](https://github.com/AxielT/Upsclaler-Guide/assets/125114641/6c0e351c-b2a1-42b6-9344-b104d226474c)
 
-Nvidia Control Panel > Manage 3D Settings > DSR - Factors'e gelip istediğiniz çözünürlüğü seçin.
+Nvidia Control Panel > Manage 3D Settings > DSR - Factors'e gelip istediğiniz çözünürlüğü aktif edin ve ok'a basıp ardından apply'a basın.
 
 ![image](https://github.com/AxielT/Upsclaler-Guide/assets/125114641/966fb2d8-a878-4ea1-aafc-bfcce3abf951)
 
-Ardından Adjust Desktop Size and Positions sekmesine gelin. No scaling seçeneğini seçin ve işaretlediğim kutucukta tik varsa kaldırın.
+Ardından Adjust Desktop Size and Positions sekmesine gelin. No scaling seçeneğini seçin ve işaretlediğim kutucukta tik varsa kaldırın. Apply'e basın.
 
 ![image](https://github.com/AxielT/Upsclaler-Guide/assets/125114641/7abbff34-4ade-4c34-9f57-a0fda06810a0)
 
