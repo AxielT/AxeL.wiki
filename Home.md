@@ -1,3 +1,5 @@
+### ANA KONU
+
 Bu rehber upscaler modunun patreon versiyonu üzerine yazılmıştır. Nexus sürümü de buna benzer kurulmaktadır ama patreon sürümü kadar ek ayara ihtiyaç duymamakta o yüzden onun için rehbere pek ihtiyaç yok. Şimdi gelelim patreon sürümünü nasıl kuracağımıza:
 
 1. Öncelikle indirdiğiniz rar dosyasını normal bir mod kurarmış gibi kurun.
