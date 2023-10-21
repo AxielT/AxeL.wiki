@@ -1,6 +1,8 @@
-# ANA KONU
+# Upscaler Rehberi
 
 Bu rehber upscaler modunun patreon versiyonu üzerine yazılmıştır. Nexus sürümü de buna benzer kurulmaktadır ancak patreon sürümü kadar ek ayara ihtiyaç duymamaktadır o yüzden onun için rehbere pek ihtiyaç yoktur.
+
+### Upscaler modunun kurulumu
 
 1. Öncelikle indirdiğiniz rar dosyasını normal bir mod kurarmış gibi kurun.
 2. Oyunu tam ekran değil de penceresiz tam ekran modun da çalıştırın. (Nasıl yapıldığını az sonra göstereceğim.)
@@ -63,7 +65,7 @@ Burası biraz önemli. Yine size kalmış bir ayar tabii ki ama ben hangi kalite
 
 0 - Default: Varsayılan ayar olarak geçiyor. Seçtiğiniz kalite derecesinin varsayılan ön ayarını kullanıyor direkt olarak.
 
-1 - Preset A (Perf/Dengeli/Kalite modları için tasarlandı) : Eksik girdileri olan (hareket vektörleri gibi) öğeler için gölgelenmeyle mücadele etmeye en uygun eski bir ön ayar.
+1 - Preset A (Perf/Dengeli/Kalite modları için tasarlandı) : Eksik girdileri olan (hareket vektörleri gibi) öğeler için ghostingle mücadele etmeye en uygun eski bir ön ayar. (https://www.technopat.net/2023/05/30/monitorde-ghosting-nedir/)
 
 2 - Preset B: Preset A ile aynı işlevi görüyor ancak Ultra Performans modu için tasarlandı.
 
@@ -79,7 +81,7 @@ Burası biraz önemli. Yine size kalmış bir ayar tabii ki ama ben hangi kalite
 
 ![image](https://github.com/AxielT/Upsclaler-Guide/assets/125114641/21a43d74-0c9e-4814-b0ce-a6f0ecb88e2d)
  
-Bu ayar sadece FSR kullananlar için. Oyun FOV'unuz ile aynı olmak zorun da aksi takdir de yanlış gölgelendirmeye sebep olabilir.
+Bu ayar sadece FSR kullananlar için. Oyun FOV'unuz ile aynı olmak zorun da aksi takdir de ghostinge sebep olabilir. (Ghosting hakkında bilgi edinmek isteyenler için: https://www.technopat.net/2023/05/30/monitorde-ghosting-nedir/
 
 ───────────────────────────────────────────────────────────────────────────────────────────────────────────
 
@@ -131,7 +133,7 @@ Ardından Adjust Desktop Size and Positions sekmesine gelin. No scaling seçene�
 
 ───────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-![image](https://github.com/AxielT/Upsclaler-Guide/assets/125114641/7abbff34-4ade-4c34-9f57-a0fda06810a0)
+![image](https://github.com/AxielT/Upsclaler-Guide/assets/125114641/bb3d981c-c82b-484e-99e2-c7d2060b6898)
 
 Son olarak masaüstü çözünürlüğünüzü yeni aktif ettiğiniz çözünürlük olacak şekilde değiştirin. İşlem bu kadar!
 
