@@ -25,7 +25,7 @@ Eğer SSE Display Tweaks kullanıyorsanız ayarları oradan değiştiriyoruz. Oy
 
 **SkyrimUpscalerENBTestBuild\SKSE\Plugins** adresinde bulunan SkyrimUpscaler.ini dosyasını açalım. 
 
-───────────────────────────────────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────────────────────────────────────────────
 
 ![image](https://github.com/AxielT/Upsclaler-Guide/assets/125114641/a10f9fbd-b107-4871-b65d-e468bd6aee80)
 
