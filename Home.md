@@ -68,7 +68,7 @@ SS alırken upscaler menüsünün gizlenmesini sağlar.
 
 ![image](https://github.com/AxielT/Upsclaler-Guide/assets/125114641/34ba466d-d46e-4f20-b905-44b415796655)
 
-Bu sekme yine size kalmış. Hangi ayarı hangi tuşa atamak isterseniz. Hangi sayının hangi tuşa denk geldiğini öğrenmek için bu siteye bakabilirsiniz: https://www.creationkit.com/index.php?title=Input_Script
+Bu sekme yine size kalmış. Hangi ayarı hangi tuşa atamak isterseniz. Hangi sayının hangi tuşa denk geldiğini öğrenmek için bu siteye bakabilirsiniz: https://oprypin.github.io/crystal-imgui/ImGui/ImGuiKey.html
 
 ## Notlar ve Patreon versiyonunu nasıl temin edeceğiniz hakkında
 
