@@ -43,7 +43,7 @@ Gelelim kalite derecemize. Burada en iyi seçeneği seçmek size düşüyor. Tek
 ![image](https://github.com/AxielT/Upsclaler-Guide/assets/125114641/015f35f6-e637-4af0-a239-52cd82a82f0a)
 
 
-Ben bu ayarı hiç ellemedim ve ellemenize de pek önermem. İsteyen olursa keyfine göre oynayabilir tabii ki.
+Ben bu ayarı bir kere elledim ve ellemenizi de pek önermem. Bırakın böyle kalsın. İsteyen olursa keyfine göre oynayabilir tabii ki.
 
 ───────────────────────────────────────────────────────────────────────────────
 
