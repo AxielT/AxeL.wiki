@@ -17,7 +17,7 @@ Oyunu tam ekran değil de penceresiz tam ekran da çalıştırmak için:
 
 SkyrimPrefs.ini'den **bFullScreen= 0** ve **bBorderless= 1** olduğuna dikkat edin.
 
-Eğer SSE Display Tweaks kullanıyorsanız ayarları oradan değiştiriyoruz. Oyunun ini dosyasını ellemenize gerek yok. Bunun için de **''SSE Display Tweaks\SKSE\Plugins''** adresinde bulunan SSEDisplayTweaks.ini dosyasını açın ve ''**Fullscreen= false**'' , ''**Borderless= true**'' , ''**BorderlessUpscale= false**'' değerlerini bu şekilde değiştirin. **(Eğer yanlarında ''#'' işareti varsa kaldırın bu önemli buna dikkat edin aksi takdir de değerler hiç bir anlam ifade etmez.)**
+Eğer SSE Display Tweaks kullanıyorsanız ayarları oradan değiştiriyoruz. Oyunun ini dosyasını ellemenize gerek yok. Bunun için de **''SSE Display Tweaks\SKSE\Plugins''** adresinde bulunan SSEDisplayTweaks.ini dosyasını açın ve ''**Fullscreen= false**'' , ''**Borderless= true**'' , ''**BorderlessUpscale= false**'' değerlerini bu şekilde değiştirin. **(Eğer başlarında ''#'' işareti varsa kaldırın bu önemli buna dikkat edin aksi takdir de değerler hiç bir anlam ifade etmez.)**
 
 ### Upscaler Ayarları
 
