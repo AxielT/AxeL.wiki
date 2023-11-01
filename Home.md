@@ -108,7 +108,7 @@ Bu sekme yine size kalmış. Hangi ayarı hangi tuşa atamak isterseniz. Hangi s
 **Dip Not 4: Aramızda 4000 serisi ekran kartı olan varsa onlar için FG (Frame Generation) teknolojisini kullanmakta mümkün ancak bunu kendim de deneyemediğimden anlatamıyorum. Özelden isteyen olursa seve seve yardımcı olurum.**
 
 
-## EK AYAR
+## EK AYAR (OPSİYONEL)
 
 Burası benim gibi 1080p monitöre sahip olan ancak oyunu 2K veya 4K oynamak isteyenler için. (Her oyun için geçerlidir bu arada ancak sadece DSR'e kadar olan yeri uygulasanız yeterli olacaktır diye düşünüyorum. Skyrim biraz daha ayar istiyor)
 
