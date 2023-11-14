@@ -14,7 +14,7 @@ Gereksinimler
 
 TK Dodge veya DMCO (İsteğe bağlı bazı movesetler kendine özgü dodge animasyonları ile geliyor ve çoğunluğu TK Dodge ile uyumlu)
 
-[Judgement Cut End - ap05's Remake PI DAR Nemesis MCO](https://www.nexusmods.com/skyrimspecialedition/mods/76068)
+[Judgement Cut End - ap05's Remake PI DAR Nemesis MCO](https://www.nexusmods.com/skyrimspecialedition/mods/76068) (MCO versiyonunu değil diğer versiyonu yükleyin.)
 
 One Click Power Attack, For Honor Power attack veya eş değer bir mod
 
