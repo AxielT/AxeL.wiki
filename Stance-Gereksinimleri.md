@@ -1,4 +1,4 @@
-## Gereksinimler 
+Gereksinimler 
 
 [Stances - Dynamic Animation Sets](https://www.nexusmods.com/skyrimspecialedition/mods/40484)
 
