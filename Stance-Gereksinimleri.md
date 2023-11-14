@@ -20,6 +20,8 @@ One Click Power Attack, For Honor Power attack veya eş değer bir mod
 
 [Dual Wielding Unlocker](https://www.nexusmods.com/skyrimspecialedition/mods/85814)
 
+[Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579?tab=description)
+
 [MCO - ADXP Unarmed (Barehand) PowerAttack fix](https://www.nexusmods.com/skyrimspecialedition/mods/93294)
 
 [Customized attacked animation repository](https://www.nexusmods.com/skyrimspecialedition/mods/92910) (Merak etmetyin gereksinimlerde bulunan ''(SGC) Scriptfree Behavior Staggerlock - SBS'' modunu kurmanıza gerek yok. Farklı eş değer bir mod iş görüyor yine. Chocolate Poise Plus gibi.)
