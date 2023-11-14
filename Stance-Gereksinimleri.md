@@ -1,0 +1,41 @@
+Gereksinimler
+
+[Stances - Dynamic Animation Sets](https://www.nexusmods.com/skyrimspecialedition/mods/40484)
+
+[Attack – MCO|DXP](https://modding-guild.com/mod/attack-mcodxp/) (Yüklerken Distar Experience seçin)
+
+[Elden Rim - Weapon Arts 2.8.4 (MCO)](https://www.nexusmods.com/skyrimspecialedition/mods/65625) (İlk dört dosyayı yüklemeniz yeterli.)
+
+[dTry's Key Utils](https://www.nexusmods.com/skyrimspecialedition/mods/69944) AE için bunu da indirin: [dTry Plugin Updates](https://www.nexusmods.com/skyrimspecialedition/mods/85740)
+
+[Skyrim Spear Mechanic ](https://www.nexusmods.com/skyrimspecialedition/mods/25146)
+
+[Smooth Moveset + Opsiyonel dosyalardan ''Skyrim Spear Mechanic Grip position fix''](https://www.nexusmods.com/skyrimspecialedition/mods/70531?tab=files)
+
+TK Dodge veya DMCO (İsteğe bağlı bazı movesetler kendine özgü dodge animasyonları ile geliyor ve çoğunluğu TK Dodge ile uyumlu)
+
+[Judgement Cut End - ap05's Remake PI DAR Nemesis MCO](https://www.nexusmods.com/skyrimspecialedition/mods/76068)
+
+One Click Power Attack, For Honor Power attack veya eş değer bir mod
+
+[Dual Wielding Unlocker](https://www.nexusmods.com/skyrimspecialedition/mods/85814)
+
+[MCO - ADXP Unarmed (Barehand) PowerAttack fix](https://www.nexusmods.com/skyrimspecialedition/mods/93294)
+
+[Customized attacked animation repository](https://www.nexusmods.com/skyrimspecialedition/mods/92910) (Merak etmetyin gereksinimlerde bulunan ''(SGC) Scriptfree Behavior Staggerlock - SBS'' modunu kurmanıza gerek yok. Farklı eş değer bir mod iş görüyor yine. Chocolate Poise Plus gibi.)
+
+[The Witcher Signs](https://www.nexusmods.com/skyrimspecialedition/mods/90645)
+
+[Animated Armoury DAR Modified Conditions](https://www.nexusmods.com/skyrimspecialedition/mods/74320) (İsteğe bağlı)
+
+[True Directional Movement - Modernized Third Person Gameplay](https://www.nexusmods.com/skyrimspecialedition/mods/51614) (İsteğe bağlı ama önerilir)
+
+Eğer TUDM kurulu ise bu ayarı yapın. 
+
+![image](https://github.com/AxielT/Upscaler-Rehberi/assets/125114641/c4eefaa9-114d-4ffd-84e0-dfe14771988e)
+
+
+
+
+
+
