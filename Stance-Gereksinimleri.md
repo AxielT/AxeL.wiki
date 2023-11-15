@@ -33,7 +33,7 @@ One Click Power Attack, For Honor Power attack veya eş değer bir mod
 
 [True Directional Movement - Modernized Third Person Gameplay](https://www.nexusmods.com/skyrimspecialedition/mods/51614)
 
-Eğer TUDM için yapmanız gereken ayar:
+TUDM için yapmanız gereken ayar:
 
 ![image](https://github.com/AxielT/Upscaler-Rehberi/assets/125114641/c4eefaa9-114d-4ffd-84e0-dfe14771988e)
 
