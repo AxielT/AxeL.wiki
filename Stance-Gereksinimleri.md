@@ -39,6 +39,10 @@ Eğer TUDM için yapmanız gereken ayar:
 
 ## İsteğe Bağlı Olanlar (İndirmeniz önerilir)
 
+[Plus Combat](https://www.nexusmods.com/skyrimspecialedition/mods/100915)
+
+[Chocolate Poise Plus - Addons and Rebalancing](https://www.nexusmods.com/skyrimspecialedition/mods/82091)
+
 [Animated Armoury DAR Modified Conditions](https://www.nexusmods.com/skyrimspecialedition/mods/74320)
 
 TK Dodge veya DMCO (Bazı movesetler kendine özgü dodge animasyonları ile geliyor ve çoğunluğu TK Dodge ile uyumlu)
