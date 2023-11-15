@@ -1,6 +1,10 @@
-Gereksinimler 
+# Gereksinimler
+
+## Zorunlu Gereksinimler
 
 [Stances - Dynamic Animation Sets](https://www.nexusmods.com/skyrimspecialedition/mods/40484)
+
+[Modern Stagger Lock](https://github.com/max-su-2019/ModernStaggerLock/releases) AE için: [Modern Stagger Lock AE](https://github.com/SkyHorizon3/ModernStaggerLock/releases)
 
 [Attack – MCO|DXP](https://modding-guild.com/mod/attack-mcodxp/) (Yüklerken Distar Experience seçin)
 
@@ -11,8 +15,6 @@ Gereksinimler
 [Skyrim Spear Mechanic ](https://www.nexusmods.com/skyrimspecialedition/mods/25146)
 
 [Smooth Moveset + Opsiyonel dosyalardan ''Skyrim Spear Mechanic Grip position fix''](https://www.nexusmods.com/skyrimspecialedition/mods/70531?tab=files)
-
-TK Dodge veya DMCO (İsteğe bağlı bazı movesetler kendine özgü dodge animasyonları ile geliyor ve çoğunluğu TK Dodge ile uyumlu)
 
 [Judgement Cut End - ap05's Remake PI DAR Nemesis MCO](https://www.nexusmods.com/skyrimspecialedition/mods/76068) (MCO versiyonunu değil diğer versiyonu yükleyin.)
 
@@ -28,16 +30,21 @@ One Click Power Attack, For Honor Power attack veya eş değer bir mod
 
 [The Witcher Signs](https://www.nexusmods.com/skyrimspecialedition/mods/90645)
 
-[Animated Armoury DAR Modified Conditions](https://www.nexusmods.com/skyrimspecialedition/mods/74320) (İsteğe bağlı)
 
-[True Directional Movement - Modernized Third Person Gameplay](https://www.nexusmods.com/skyrimspecialedition/mods/51614) (İsteğe bağlı ama önerilir)
+[True Directional Movement - Modernized Third Person Gameplay](https://www.nexusmods.com/skyrimspecialedition/mods/51614)
 
-Eğer TUDM kurulu ise bu ayarı yapın:
+Eğer TUDM için yapmanız gereken ayar:
 
 ![image](https://github.com/AxielT/Upscaler-Rehberi/assets/125114641/c4eefaa9-114d-4ffd-84e0-dfe14771988e)
 
+## İsteğe Bağlı Olanlar (Hepsi şiddetle önerilir)
 
-Bu modların gerektirdiği modları da kurmayı unutmayın! Customized attacked animation repository modunda istisna var o kadar.
+[Animated Armoury DAR Modified Conditions](https://www.nexusmods.com/skyrimspecialedition/mods/74320)
+
+TK Dodge veya DMCO (Bazı movesetler kendine özgü dodge animasyonları ile geliyor ve çoğunluğu TK Dodge ile uyumlu)
+
+
+**Bu modların gerektirdiği modları da kurmayı unutmayın! Customized attacked animation repository modunda istisna var o kadar.**
 
 
 
