@@ -101,7 +101,7 @@ Bu sekme yine size kalmış. Hangi ayarı hangi tuşa atamak isterseniz. Hangi s
 
 **Dip Not: Kalite derecesini değiştirmek için oyunu kapatmalısınız. Diğer seçenekler upscaler modunun menüsünden oyun içindeyken rahatlıkla değiştirilebilir.**
 
-**Dip Not 2: Patreon sürümü normalde paralı ancak isteyen olursa özelden ücretsiz verebilirim. Eğer patreon versiyonunu almak isteyen varsa: https://www.patreon.com/PureDark buradan abone olarak temin edebilirsiniz.**
+**Dip Not 2: Eğer patreon versiyonunu almak isteyen varsa: https://www.patreon.com/PureDark buradan abone olarak temin edebilirsiniz.**
 
 **Dip Not 3: Alt tarafta bir kaç ayar daha görebiliriniz ancak onlar daha kullanılmıyor. O yüzden onları ellemiyoruz.**
 
