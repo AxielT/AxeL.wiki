@@ -37,7 +37,7 @@ Eğer TUDM için yapmanız gereken ayar:
 
 ![image](https://github.com/AxielT/Upscaler-Rehberi/assets/125114641/c4eefaa9-114d-4ffd-84e0-dfe14771988e)
 
-## İsteğe Bağlı Olanlar (Hepsi şiddetle önerilir)
+## İsteğe Bağlı Olanlar (İndirmeniz önerilir)
 
 [Animated Armoury DAR Modified Conditions](https://www.nexusmods.com/skyrimspecialedition/mods/74320)
 
