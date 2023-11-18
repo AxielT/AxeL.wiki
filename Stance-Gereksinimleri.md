@@ -4,6 +4,8 @@
 
 [Stances - Dynamic Animation Sets](https://www.nexusmods.com/skyrimspecialedition/mods/40484)
 
+[Open Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92109)
+
 [Modern Stagger Lock](https://github.com/max-su-2019/ModernStaggerLock/releases) AE için: [Modern Stagger Lock AE](https://github.com/SkyHorizon3/ModernStaggerLock/releases)
 
 [Attack – MCO|DXP](https://modding-guild.com/mod/attack-mcodxp/) (Yüklerken Distar Experience seçin)
