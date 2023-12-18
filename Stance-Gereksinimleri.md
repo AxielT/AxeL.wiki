@@ -24,7 +24,7 @@ One Click Power Attack, For Honor Power attack veya eş değer bir mod
 
 [Dual Wielding Unlocker](https://www.nexusmods.com/skyrimspecialedition/mods/85814)
 
-[Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579?tab=description)
+[Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579?tab=description) (dTry Plugin Updates yüklerken tik atmayı unutmayın)
 
 [MCO - ADXP Unarmed (Barehand) PowerAttack fix](https://www.nexusmods.com/skyrimspecialedition/mods/93294)
 
