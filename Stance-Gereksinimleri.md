@@ -20,7 +20,7 @@
 
 [Judgement Cut End - ap05's Remake PI DAR Nemesis MCO](https://www.nexusmods.com/skyrimspecialedition/mods/76068) (MCO versiyonunu değil diğer versiyonu yükleyin.)
 
-One Click Power Attack, For Honor Power attack veya eş değer bir mod
+One Click Power Attack NG, For Honor Power attack veya eş değer bir mod
 
 [Dual Wielding Unlocker](https://www.nexusmods.com/skyrimspecialedition/mods/85814)
 
