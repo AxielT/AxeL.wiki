@@ -1,5 +1,7 @@
 # Gereksinimler
 
+Modları bu sırada kurmanız önerilir.
+
 ## Zorunlu Gereksinimler
 
 [Stances - Dynamic Animation Sets](https://www.nexusmods.com/skyrimspecialedition/mods/40484)
