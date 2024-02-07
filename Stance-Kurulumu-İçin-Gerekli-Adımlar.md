@@ -1,4 +1,4 @@
-# Stance Kurulumu İçin Rehber
+# Stance Kurulumu İçin Gerekli Adımlar
 
 ### 1- Synthesis ile yeni silah tiplerini oyuna tanıtmak.
 
