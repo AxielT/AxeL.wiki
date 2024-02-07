@@ -34,6 +34,8 @@ Eğer ki hata varsa işaretlediğim iki seçeneği de Latest'e getirin ve biraz 
 
 Eğer ki işlem sırasında program hata veriyorsa yüksek ihtimalle oyuna yeni silah tipi ekleyen bir modunuzdan dolayıdır. Genelde hata kısmında hangi mod olduğunu belirtir.
 
+**NOT: Vanilla dışı silah ekleyen her mod eklediğiniz de ve çıkardığınız da Synthesis'İ yeniden çalıştırmayı unutmayın!**
+
 # 2- Nemesis çalıştırırken işaretlemeniz gerekenler
 
 * ![image](https://github.com/AxielT/AxeL/assets/125114641/e8fb33ee-aa62-473d-94ea-c79c20edf748)
