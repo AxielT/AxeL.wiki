@@ -16,8 +16,6 @@ Modları bu sırada kurmanız önerilir.
 
 [Attack – MCO|DXP](https://modding-guild.com/mod/attack-mcodxp/) (Yüklerken Distar Experience seçin)
 
-[Customized attacked animation repository](https://www.nexusmods.com/skyrimspecialedition/mods/92910) (Merak etmetyin gereksinimlerde bulunan ''(SGC) Scriptfree Behavior Staggerlock - SBS'' modunu kurmanıza gerek yok. Farklı eş değer bir mod iş görüyor yine. Chocolate Poise Plus, Maxsu Poise gibi.)
-
 [Elden Rim - Weapon Arts 2.9.7 (MCO)](https://www.nexusmods.com/skyrimspecialedition/mods/65625) (**Elden Rim Base** ve **Elden Rim Weapon Arts - beta** dosyalarını yüklemeniz yeterli geri kalanlar opsiyonel.)
 
 [dTry's Key Utils](https://www.nexusmods.com/skyrimspecialedition/mods/69944) AE için bunu da indirin: [dTry Plugin Updates](https://www.nexusmods.com/skyrimspecialedition/mods/85740) (AE versiyonu indirenler yüklerken Elden Counter seçeneğine tıklamayı unutmayın!)
