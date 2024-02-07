@@ -10,7 +10,7 @@
 
 [Attack – MCO|DXP](https://modding-guild.com/mod/attack-mcodxp/) (Yüklerken Distar Experience seçin)
 
-[Elden Rim - Weapon Arts 2.9.7 (MCO)](https://www.nexusmods.com/skyrimspecialedition/mods/65625) (**''Elden Rim Base'** ve **''Elden Rim Weapon Arts - beta''** dosyalarını yüklemeniz yeterli geri kalanlar opsiyonel.)
+[Elden Rim - Weapon Arts 2.9.7 (MCO)](https://www.nexusmods.com/skyrimspecialedition/mods/65625) (**Elden Rim Base** ve **Elden Rim Weapon Arts - beta** dosyalarını yüklemeniz yeterli geri kalanlar opsiyonel.)
 
 [dTry's Key Utils](https://www.nexusmods.com/skyrimspecialedition/mods/69944) AE için bunu da indirin: [dTry Plugin Updates](https://www.nexusmods.com/skyrimspecialedition/mods/85740)
 
