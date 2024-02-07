@@ -50,6 +50,8 @@ TK Dodge veya DMCO (Bazı movesetler kendine özgü dodge animasyonları ile gel
 
 **Bu modların gerektirdiği modları da kurmayı unutmayın! Customized attacked animation repository modunda istisna var o kadar.**
 
+# ÖNEMLİ NOT: Stances - Dynamic Animation Sets (Add-On) modunu yüklemeyin. Bu kurulum da sıkıntı çıkarabiliyor. Test etmem gerek.
+
 
 
 
