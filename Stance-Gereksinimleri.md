@@ -8,6 +8,8 @@
 
 [Modern Stagger Lock](https://github.com/max-su-2019/ModernStaggerLock/releases) AE için: [Modern Stagger Lock AE](https://github.com/SkyHorizon3/ModernStaggerLock/releases)
 
+[Dual Wield Parrying SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/85505) veya eş değer bir mod
+
 [Attack – MCO|DXP](https://modding-guild.com/mod/attack-mcodxp/) (Yüklerken Distar Experience seçin)
 
 [Elden Rim - Weapon Arts 2.9.7 (MCO)](https://www.nexusmods.com/skyrimspecialedition/mods/65625) (**Elden Rim Base** ve **Elden Rim Weapon Arts - beta** dosyalarını yüklemeniz yeterli geri kalanlar opsiyonel.)
