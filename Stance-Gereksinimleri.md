@@ -48,7 +48,7 @@ TDM için yapmanız gereken ayar:
 TK Dodge veya DMCO (Bazı movesetler kendine özgü dodge animasyonları ile geliyor ve çoğunluğu TK Dodge ile uyumlu)
 
 
-##**Bu modların gerektirdiği modları da kurmayı unutmayın! Customized attacked animation repository modunda istisna var o kadar.**
+## Bu modların gerektirdiği modları da kurmayı unutmayın! Customized attacked animation repository modunda istisna var o kadar.
 
 # ÖNEMLİ NOT: Stances - Dynamic Animation Sets (Add-On) modunu yüklemeyin. Bu kurulum da sıkıntı çıkarabiliyor. Test etmem gerek.
 
