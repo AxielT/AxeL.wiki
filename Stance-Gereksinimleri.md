@@ -41,9 +41,7 @@ TDM için yapmanız gereken ayar:
 
 ## İsteğe Bağlı Olanlar (İndirmeniz önerilir)
 
-[Plus Combat](https://www.nexusmods.com/skyrimspecialedition/mods/100915)
-
-[Chocolate Poise Plus - Addons and Rebalancing](https://www.nexusmods.com/skyrimspecialedition/mods/82091)
+[Maxsu Poise](https://github.com/max-su-2019/MaxsuPoise/releases) AE için: [Maxsu Poise AE](https://github.com/SkyHorizon3/MaxsuPoise/releases) (Şiddetle önerilir) **Eğer ki yükleyecekseniz Elden Rim Weapon Arts modunun sayfasından Maxsu Poise yamasını indirmeyi unutmayın!**
 
 [Animated Armoury DAR Modified Conditions](https://www.nexusmods.com/skyrimspecialedition/mods/74320)
 
