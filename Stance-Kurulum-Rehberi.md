@@ -6,9 +6,9 @@
 
 Synthesis için gerekli dosya: [.NET 8.0](https://dotnet.microsoft.com/en-us/download)
 
-* İndirme işlemi bittikten sonra MO2 üzerinden sanki bir modmuş gibi kurun.
-* Boş bir mod oluşturun. Synthesis çıktısını buraya yönlendireceğiz. Oluşturduğunuz moda tik atmayı unutmayın!
-* Çalıştırılabilirlere ekleyin (Nemesis, Bodyslide gibi)
+* İndirme işlemi bittikten sonra dosyayı zipten çıkarın. İstediğiniz bir adrese kopyalayın. Kopyaladığınız dizinde Türkçe karakter olmamasına dikkat edin sıkıntı çıkabiliyor.
+* MO2 üzerinden boş bir mod oluşturun. Synthesis çıktısını buraya yönlendireceğiz. Oluşturduğunuz moda tik atmayı unutmayın!
+* Synthesis'i çalıştırılabilirlere ekleyin (Nemesis, Bodyslide gibi)
 
 ![image](https://github.com/AxielT/AxeL/assets/125114641/5f66b7a1-7b60-44e1-a07e-b9370712a2fc)
 
