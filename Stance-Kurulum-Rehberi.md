@@ -40,7 +40,7 @@ Eğer ki işlem sırasında program hata veriyorsa yüksek ihtimalle oyuna yeni 
 * ![image](https://github.com/AxielT/AxeL/assets/125114641/5e3b989c-db93-4310-ae8f-fff356908912)
 * ![image](https://github.com/AxielT/AxeL/assets/125114641/4112c0e8-74c2-4ca2-9092-94279a5bbba2)
 
-*  ![image](https://github.com/AxielT/AxeL/assets/125114641/108a18a6-8c63-4ea6-a581-f012cbffddb6) İsteğe bağlı stun&poise patchi. Test edilmedi. **Vanilla Behavior patchine tik atmayın!**
+* ![image](https://github.com/AxielT/AxeL/assets/125114641/108a18a6-8c63-4ea6-a581-f012cbffddb6) İsteğe bağlı stun&poise patchi. Test edilmedi. **Vanilla Behavior patchine tik atmayın!**
 
 * ![image](https://github.com/AxielT/AxeL/assets/125114641/8fb266e2-943e-41ff-9fbf-64394a8619a2)
 * ![image](https://github.com/AxielT/AxeL/assets/125114641/cd36a6c0-0c44-4d45-858d-4eccf5cb42f7)
