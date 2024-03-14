@@ -8,6 +8,8 @@ Modları bu sırada kurmanız önerilir.
 
 [Open Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92109)
 
+[Object Categorization Framework](https://www.nexusmods.com/skyrimspecialedition/mods/81469)
+
 [Modern Stagger Lock](https://github.com/max-su-2019/ModernStaggerLock/releases) AE için: [Modern Stagger Lock AE](https://github.com/SkyHorizon3/ModernStaggerLock/releases)
 
 [Elden Counter](https://www.nexusmods.com/skyrimspecialedition/mods/65579?tab=description)
