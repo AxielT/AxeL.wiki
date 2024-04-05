@@ -52,8 +52,19 @@ TDM için yapmanız gereken ayar:
 
 TK Dodge veya DMCO (Bazı movesetler kendine özgü dodge animasyonları ile geliyor ve çoğunluğu TK Dodge ile uyumlu)
 
-
 ## Bu modların gerektirdiği modları  da kurmayı unutmayın!
+
+# Özel Movesetler için Gerekli Modlar
+
+Linklerini verdiğim silahlara özel bir moveset atadım. Kullanmak isteyenler indirebilir. Zorunlu değildir.
+
+Eğer bu özelliği kullanmak istemiyorsanız kurulumun içindeki OAR klasöründen ''Unique'' ismi ile başlayan tüm klasörleri silmeniz yeterlidir.
+
+[Storm Calling Magic 2](https://www.nexusmods.com/skyrimspecialedition/mods/89643?tab=description)
+
+[Zerofrost Ultimate Armor Collection](https://www.nexusmods.com/skyrimspecialedition/mods/45145) (Craft Only indirmeniz önerilir ama diğer versiyonu da indirebilirsiniz size kalmış)
+
+[Relentless](https://www.nexusmods.com/skyrimspecialedition/mods/114022)
 
 # ÖNEMLİ NOT: Stances - Dynamic Animation Sets (Add-On) modunu yüklemeyin. Bu kurulum da sıkıntı çıkarabiliyor. Test etmem gerek.
 
