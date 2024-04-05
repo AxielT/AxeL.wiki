@@ -18,17 +18,17 @@ Modları bu sırada kurmanız önerilir.
 
 [Attack – MCO|DXP](https://modding-guild.com/mod/attack-mcodxp/) (Yüklerken Distar Experience seçin)
 
-[Elden Rim - Weapon Arts 2.9.7 (MCO)](https://www.nexusmods.com/skyrimspecialedition/mods/65625) (**Elden Rim Base** ve **Elden Rim Weapon Arts - beta** dosyalarını yüklemeniz yeterli geri kalanlar opsiyonel.)
+[Elden Rim - Weapon Arts 2.9.7 (MCO)](https://www.nexusmods.com/skyrimspecialedition/mods/65625) (**Elden Rim Base** dosyasını yüklemeniz yeterli geri kalanlar opsiyonel.)
 
 [dTry's Key Utils](https://www.nexusmods.com/skyrimspecialedition/mods/69944) AE için bunu da indirin: [dTry Plugin Updates](https://www.nexusmods.com/skyrimspecialedition/mods/85740) (AE versiyonu indirenler yüklerken Elden Counter seçeneğine tıklamayı unutmayın!)
 
 [Skyrim Spear Mechanic ](https://www.nexusmods.com/skyrimspecialedition/mods/25146)
 
-[Smooth Moveset + Opsiyonel dosyalardan ''Skyrim Spear Mechanic Grip position fix''](https://www.nexusmods.com/skyrimspecialedition/mods/70531?tab=files)
+[Smooth Moveset](https://www.nexusmods.com/skyrimspecialedition/mods/70531?tab=files) (**Opsiyonel dosyalardan ''Skyrim Spear Mechanic Grip position fix'' dosyasını da indirin**)
 
 [Judgement Cut End - ap05's Remake PI DAR Nemesis MCO](https://www.nexusmods.com/skyrimspecialedition/mods/76068) (MCO versiyonunu değil diğer versiyonu yükleyin.)
 
-One Click Power Attack NG, For Honor Power attack veya eş değer bir mod **(Sadece bir tanesini yükleyin!)**
+[One Click Power Attack NG](https://www.nexusmods.com/skyrimspecialedition/mods/60878), [For Honor Power Attack](https://www.nexusmods.com/skyrimspecialedition/mods/87228) veya eş değer bir mod **(Sadece bir tanesini yükleyin!)**
 
 [Dual Wielding Unlocker](https://www.nexusmods.com/skyrimspecialedition/mods/85814)
 
@@ -46,7 +46,7 @@ TDM için yapmanız gereken ayar:
 
 ## İsteğe Bağlı Olanlar (İndirmeniz önerilir)
 
-[Maxsu Poise](https://github.com/max-su-2019/MaxsuPoise/releases) AE için: [Maxsu Poise AE](https://github.com/SkyHorizon3/MaxsuPoise/releases) (Şiddetle önerilir) **Eğer ki yükleyecekseniz Elden Rim Weapon Arts modunun sayfasından Maxsu Poise yamasını indirmeyi unutmayın!**
+[Maxsu Poise](https://github.com/max-su-2019/MaxsuPoise/releases) AE için: [Maxsu Poise AE](https://github.com/SkyHorizon3/MaxsuPoise/releases) **Eğer ki yükleyecekseniz Elden Rim Weapon Arts modunun sayfasından Maxsu Poise yamasını indirmeyi unutmayın!**
 
 [Animated Armoury DAR Modified Conditions](https://www.nexusmods.com/skyrimspecialedition/mods/74320)
 
@@ -65,6 +65,12 @@ Eğer bu özelliği kullanmak istemiyorsanız kurulumun içindeki OAR klasörün
 [Zerofrost Ultimate Armor Collection](https://www.nexusmods.com/skyrimspecialedition/mods/45145) (Craft Only indirmeniz önerilir ama diğer versiyonu da indirebilirsiniz size kalmış)
 
 [Relentless](https://www.nexusmods.com/skyrimspecialedition/mods/114022)
+
+[Mage Glass Sword](https://www.nexusmods.com/skyrimspecialedition/mods/38798)
+
+[Valermos](https://www.nexusmods.com/skyrimspecialedition/mods/112999)
+
+[Sworn Greatsword](https://www.nexusmods.com/skyrimspecialedition/mods/104815)
 
 # ÖNEMLİ NOT: Stances - Dynamic Animation Sets (Add-On) modunu yüklemeyin. Bu kurulum da sıkıntı çıkarabiliyor. Test etmem gerek.
 
