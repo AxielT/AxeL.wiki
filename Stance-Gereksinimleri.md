@@ -72,7 +72,10 @@ Eğer bu özelliği kullanmak istemiyorsanız kurulumun içindeki OAR klasörün
 
 [Sworn Greatsword](https://www.nexusmods.com/skyrimspecialedition/mods/104815)
 
-# ÖNEMLİ NOT: Stances - Dynamic Animation Sets (Add-On) modunu yüklemeyin. Bu kurulum da sıkıntı çıkarabiliyor. Test etmem gerek.
+[Curved Swords Paket (Moveset Falchion silahına atalı)](https://www.patreon.com/posts/weapon-elden-86839537)
+
+[The Heavy Greatsword](https://www.nexusmods.com/skyrimspecialedition/mods/4954)
+
 
 
 
