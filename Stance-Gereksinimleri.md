@@ -76,6 +76,8 @@ Eğer bu özelliği kullanmak istemiyorsanız kurulumun içindeki OAR klasörün
 
 [The Heavy Greatsword](https://www.nexusmods.com/skyrimspecialedition/mods/4954)
 
+[Horse-Slayer Saber](https://www.nexusmods.com/skyrimspecialedition/mods/91035?tab=files&file_id=386566&nmm=1)
+
 
 
 
