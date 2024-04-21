@@ -79,6 +79,12 @@ Eğer bu özelliği kullanmak istemiyorsanız kurulumun içindeki OAR klasörün
 [Horse-Slayer Saber](https://www.nexusmods.com/skyrimspecialedition/mods/91035?tab=files&file_id=386566&nmm=1)
 
 
+# 1.6 Versiyonu için gereksinimler
+
+Smooth Moveset Add-on
+
+İsteğe bağlı: [Phoenix Soul](https://www.patreon.com/posts/skyrim-mod-soul-85981985), [Cosplay Pack](https://www.nexusmods.com/skyrimspecialedition/mods/90892) (İçinde bulunan katanalara moveset atandı)
+
 
 
 
